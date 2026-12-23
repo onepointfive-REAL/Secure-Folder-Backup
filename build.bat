@@ -1,5 +1,5 @@
 @echo off
-echo Builder v1.0
+echo Builder v1.1
 echo.
 where python >nul 2>&1
 if errorlevel 1 (
@@ -24,6 +24,10 @@ py -m PyInstaller --onefile --console --clean --noconfirm --name decrypt decrypt
 echo Building GUI...
 echo.
 py -m PyInstaller --onedir --windowed --clean --noconfirm --icon=icon.ico --add-data "icon.ico;." --add-data "dist\encrypt.exe;." --add-data "dist\decrypt.exe;." --add-data "encrypt.py;." --add-data "decrypt.py;." gui.py
+echo.
+echo Cleaning temporary build files...
+rmdir /s /q build
+del /q *.spec
 echo.
 echo Result is in %cd%\dist\gui\
 echo.
