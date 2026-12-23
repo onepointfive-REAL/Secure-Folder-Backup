@@ -28,24 +28,6 @@ py -m pip install cryptography
 ### Running compiled executables
 No separate Python installation is required.
 
-## Installation
-
-Download or clone the project and open its folder.
-
-The project should contain:
-
-```text
-Secure Folder Backup/
-│
-├── gui.py
-├── encrypt.py
-├── decrypt.py
-├── icon.ico
-└── build.bat
-```
-
-Compiled executables will be generated in the `dist` directory.
-
 ## Usage
 
 ### Graphical Interface
