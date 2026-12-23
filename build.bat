@@ -1,5 +1,5 @@
 @echo off
-echo Builder v1.1
+echo Builder v1.2
 echo.
 where python >nul 2>&1
 if errorlevel 1 (
@@ -32,3 +32,4 @@ echo.
 echo Result is in %cd%\dist\gui\
 echo.
 :end
+pause
